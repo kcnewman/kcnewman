@@ -1,8 +1,9 @@
-<h1>Hi 👋, I'm Cecil!</h1>
-<p>I am passionate about ML/AI in Finance. I am currently exploring AI Engineering Fundamentals. Currently building <a href="https://github.com/kcnewman/ares" target="_newtab">ARES</a> - A Rent Estimation System for Accra</p>
-<p>Open to collaborate on AI/ML projects.</p>
-<ul>
-  <li><a href="mailto:newmankelvin14@gmail.com" target="_blank">Email me</a></li>
-  <li><a href="https://linkedin.com/in/kcnewman" target="_blank">LinkedIn Profile</a></li>
-  <li><a href="resume.pdf" target="_blank">Resume</a></li>
-</ul>
+# Hi, I'm Cecil! 👋
+
+I build AI/ML systems and niche tools, with interests in ML theory, NLP, AI-enabled products, and finance.
+
+I contribute to open-source NLP at [Ghana NLP](https://github.com/GhanaNLP) and work on independent projects spanning African language technologies, applied machine learning, and Linux utilities.
+
+Open to contributing to interesting open-source projects and collaborating on new ideas.
+
+[Email](mailto:newmankelvin14@gmail.com) · [LinkedIn](https://linkedin.com/in/kcnewman) · [Resume](https://github.com/kcnewman/kcnewman/blob/main/resume.pdf)

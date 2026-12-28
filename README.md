@@ -6,7 +6,8 @@ i make small tools that do one thing well.
 - [zend-python](https://github.com/usezend/zend-python): the official python client for zend
 - [usagebeam](https://github.com/kcnewman/usagebeam): your ai coding limits, in the gnome panel
 - [harbor](https://github.com/Akarikev/harbor): every dev server on localhost, in your tray. built with [@Akarikev](https://github.com/Akarikev)
-- [tally](https://github.com/kcnewman/tally-webpage): know where your money goes, right inside telegram
+
+currently building [tally](https://github.com/kcnewman/tally-webpage): know where your money goes, right inside telegram.
 
 sometimes i help out at [ghana nlp](https://github.com/GhanaNLP).
 

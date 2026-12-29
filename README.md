@@ -1,6 +1,6 @@
 ### cecil
 
-i make small tools that do one thing well.
+i build small tools that do one thing well.
 
 - [purgd](https://github.com/purgdhq/purgd): a linux disk cleaner that explains before it cleans
 - [zend-python](https://github.com/usezend/zend-python): the official python client for zend
